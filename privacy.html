@@ -15,9 +15,12 @@ main { max-width: 37.5rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
 svg { display: block; width: 3.5rem; height: 3.5rem; border-radius: 0.8rem; }
 h1 { margin: 1.25rem 0 0.5rem; font-size: 2rem; line-height: 1.2; letter-spacing: -0.02em; }
 h2 { margin: 0 0 0.25rem; font-size: 1.125rem; line-height: 1.35; }
-p { margin: 0 0 0.75rem; }
+p, ol, ul { margin: 0 0 0.75rem; }
+h3 { margin: 1rem 0 0.25rem; font-size: 1.0625rem; line-height: 1.35; }
+ol, ul { padding-left: 1.5rem; }
+li { margin: 0.25rem 0; }
 section { padding: 1.25rem 0; border-top: 1px solid var(--line); }
-section p:last-child { margin: 0; }
+section > :last-child { margin-bottom: 0; }
 header { padding-bottom: 1.25rem; }
 .quiet { color: var(--quiet); }
 a { color: var(--link); text-underline-offset: 0.2em; }
@@ -29,25 +32,27 @@ a { color: var(--link); text-underline-offset: 0.2em; }
 <svg viewBox="0 0 1024 1024" aria-hidden="true"><path fill="#047857" d="M0 0h1024v1024H0z"/><g clip-path="url(#slot)"><circle cx="512" cy="517" r="330" fill="#c67a05"/><circle cx="512" cy="517" r="284" fill="#f59e0b"/><circle cx="512" cy="517" r="238" fill="none" stroke="#fcd27a" stroke-width="14"/><path fill="#6b3f02" d="M408 511.4H369.5V473.2H408V453H369.5V414.4H408V357.5H502.7Q537.9 357.5 563.9 370.1Q589.8 382.7 604 406Q606.4 410.1 608.5 414.4H648.2V453H617.9Q618.1 457.3 618.1 461.7Q618.1 467.6 617.6 473.2H648.2V511.4H607.2Q605.8 514.2 604.3 516.9Q590.4 540.8 564.8 554.3Q539.2 567.7 504.1 567.7H469.3V667H408V511.4ZM557.7 473.2Q558.7 467.7 558.7 462.3Q558.7 457.7 558 453H468.6V473.2H557.7ZM468.6 422.8H544.9Q540.5 417.2 534.7 412.7Q523 403.7 506.6 403.7H468.6V422.8ZM468.6 503.4V521.5H507.9Q524.1 521.5 535.4 512.3Q540.3 508.3 544.2 503.4H468.6Z"/></g><rect x="152" y="765" width="720" height="72" rx="36" fill="#033d2e"/><clipPath id="slot"><path d="M0 0h1024v795H0z"/></clipPath></svg>
 <h1>PISO365 privacy policy</h1>
 <p>PISO365 collects no information about you. Everything you record stays on your phone.</p>
-<p class="quiet">Last updated December 30, 2026</p>
+<p class="quiet">Last updated January 3, 2027</p>
 </header>
 <section>
 <h2>What the app keeps on your phone</h2>
-<p>Your challenges, with your goal and where you keep the money if you say so, the amounts and notes you record, your badges and your settings, including your name if you enter one. They are in the app’s own storage. There is no account and no server, so nobody can see them from anywhere else, and that includes the person who makes PISO365.</p>
+<p>Your challenges, with your goal and where you keep the money if you say so, the amounts and notes you record, your badges and your settings, including your name if you enter one. They are in the app’s own storage. In the web app, that is the storage of your browser, or of the app on your Home Screen. There is no account and no server, so nobody can see them from anywhere else, and that includes the person who makes PISO365.</p>
 </section>
 <section>
 <h2>What the app sends</h2>
-<p>Nothing. It works without the internet. It has no ads, no analytics and no tracking.</p>
-<p>If you keep the money in GCash, Maya or GoTyme, a button on Home can open that app or its App Store page. PISO365 passes it none of your records and gets nothing back.</p>
+<p>Nothing about you. It works without the internet. It has no ads, no analytics and no tracking.</p>
+<p>The web app is a website, so your browser downloads it from piso365.merneldesign.dev, and looks there for a new version when you open it. Your records are never part of that.</p>
+<p>If you keep the money in GCash, Maya or GoTyme, a button on Home can open that app or its page in the App Store or on Google Play. PISO365 passes it none of your records and gets nothing back.</p>
 </section>
 <section>
 <h2>When a copy leaves your phone</h2>
-<p>If you back up your iPhone, the backup includes your records. It is kept by Apple or on your computer, depending on how you make your backups. On Android, your records are left out of backups.</p>
-<p>If you export a CSV file, you choose where it goes. After that, the app you sent it to decides what happens to it.</p>
+<p>If you use the app from the App Store and back up your iPhone, the backup includes your records. It is kept by Apple or on your computer, depending on how you make your backups. On Android, your records are left out of backups.</p>
+<p>If you export a CSV file, or save a backup in the web app, you choose where it goes. After that, the app you sent it to decides what happens to it. A backup holds everything you have recorded, and your name if you entered one. It is not locked, so anyone who has the file can read it.</p>
 </section>
 <section>
-<h2>Notifications</h2>
-<p>If you turn on the daily reminder, the app asks to show notifications. Reminders are made on your phone. You can turn them off in the app or in your phone’s settings, and you can keep the amount, your goal and your wallet off your lock screen.</p>
+<h2>Reminders</h2>
+<p>The web app sends no notifications. If you add its daily event, your own calendar gets the time and the words “Save for today in PISO365”, and no amount, goal or name. The company behind your calendar, such as Apple or Google, handles it under its own privacy policy.</p>
+<p>In the app from the App Store, if you turn on the daily reminder, the app asks to show notifications. Reminders are made on your phone. You can turn them off in the app or in your phone’s settings, and you can keep the amount, your goal and your wallet off your lock screen.</p>
 </section>
 <section>
 <h2>App stores</h2>
@@ -63,15 +68,15 @@ a { color: var(--link); text-underline-offset: 0.2em; }
 </section>
 <section>
 <h2>How to delete your records</h2>
-<p>In the app, open Settings and tap Delete everything. Deleting the app also removes them. A backup you made earlier can still hold a copy until you delete that backup.</p>
+<p>In the app, open Settings and tap Delete everything. Deleting the app also removes them. For the web app in a browser, so does deleting the website data of piso365.merneldesign.dev. A backup or an exported file you made earlier still holds a copy until you delete that file.</p>
 </section>
 <section>
 <h2>Changes to this policy</h2>
 <p>If the policy changes, the new version will be on this page with a new date.</p>
 </section>
 <section>
-<h2>This website</h2>
-<p><!-- Keep this only while the pages are on GitHub Pages. -->It is hosted by GitHub, which records the IP address of visitors for security. The pages themselves set no cookies.</p>
+<h2>These websites</h2>
+<p><!-- Keep this only while the pages are on GitHub Pages. -->These pages and the web app are hosted by GitHub, which records the IP address of visitors for security. They set no cookies and load nothing from other websites.</p>
 </section>
 <section>
 <h2>Contact</h2>

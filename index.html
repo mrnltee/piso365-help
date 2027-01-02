@@ -15,9 +15,12 @@ main { max-width: 37.5rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
 svg { display: block; width: 3.5rem; height: 3.5rem; border-radius: 0.8rem; }
 h1 { margin: 1.25rem 0 0.5rem; font-size: 2rem; line-height: 1.2; letter-spacing: -0.02em; }
 h2 { margin: 0 0 0.25rem; font-size: 1.125rem; line-height: 1.35; }
-p { margin: 0 0 0.75rem; }
+p, ol, ul { margin: 0 0 0.75rem; }
+h3 { margin: 1rem 0 0.25rem; font-size: 1.0625rem; line-height: 1.35; }
+ol, ul { padding-left: 1.5rem; }
+li { margin: 0.25rem 0; }
 section { padding: 1.25rem 0; border-top: 1px solid var(--line); }
-section p:last-child { margin: 0; }
+section > :last-child { margin-bottom: 0; }
 header { padding-bottom: 1.25rem; }
 .quiet { color: var(--quiet); }
 a { color: var(--link); text-underline-offset: 0.2em; }
@@ -30,6 +33,44 @@ a { color: var(--link); text-underline-offset: 0.2em; }
 <h1>PISO365 help</h1>
 <p>Write to <a href="mailto:piso365@merneldesign.dev">piso365@merneldesign.dev</a>. Say which phone you have and what you were doing when it went wrong. There is no need to send your savings records.</p>
 </header>
+<section>
+<h2>How do I put PISO365 on my Home Screen?</h2>
+<p>PISO365 is a web app. You open it at <a href="https://piso365.merneldesign.dev">piso365.merneldesign.dev</a>, and from your Home Screen it looks and works like any other app. Put it there before you record anything.</p>
+<h3>On an iPhone</h3>
+<ol>
+<li>Open piso365.merneldesign.dev in Safari.</li>
+<li>Tap Share. In Safari it is in the menu next to the address.</li>
+<li>Scroll down the list and tap Add to Home Screen.</li>
+<li>Leave Open as Web App on, and tap Add.</li>
+<li>Open PISO365 from your Home Screen, and stay online the first time. After that it also opens without internet.</li>
+</ol>
+<p>Always start from the Home Screen. On an iPhone, Safari and the app on your Home Screen keep separate records, and savings do not move from one to the other.</p>
+<h3>On an Android phone</h3>
+<ol>
+<li>Open piso365.merneldesign.dev in Chrome.</li>
+<li>Tap Get started, then Add to Home Screen.</li>
+<li>If that button is not there, open the menu with the three dots and tap Install. It can also say Add to Home screen, or Install and create shortcut.</li>
+<li>Open PISO365 from your Home Screen, and stay online the first time. After that it also opens without internet.</li>
+</ol>
+<h3>If someone sent you the link</h3>
+<p>Messenger, Facebook and some other apps open links inside themselves, and savings you record there can get lost. Tap the button with the three dots and choose Open in browser first.</p>
+</section>
+<section>
+<h2>Where are my records?</h2>
+<p>On your phone, and nowhere else. There is no account, so they do not appear on another phone by themselves, and nobody can get them back for you. The web app keeps them in the storage of your browser, or of the app on your Home Screen.</p>
+</section>
+<section>
+<h2>What can delete my records?</h2>
+<p>In the web app, any of these:</p>
+<ul>
+<li>Deleting the history and website data of your browser.</li>
+<li>Taking PISO365 off your Home Screen, or uninstalling it.</li>
+<li>Using PISO365 in Safari without the Home Screen. Safari deletes what a website has kept after seven days of using Safari without a visit to it.</li>
+<li>Using a private window. It forgets everything when you close it.</li>
+<li>Losing the phone, or having it erased.</li>
+</ul>
+<p>So put PISO365 on your Home Screen, and save a backup now and then.</p>
+</section>
 <section>
 <h2>Does PISO365 hold my money?</h2>
 <p>No. You put the money aside yourself, in a jar, an envelope or an account you already have. The app keeps count. It cannot move or deposit money.</p>
@@ -68,20 +109,24 @@ a { color: var(--link); text-underline-offset: 0.2em; }
 </section>
 <section>
 <h2>How do I keep a copy of my records?</h2>
-<p>In Settings, tap Export as CSV. You get a file that opens in any spreadsheet app, with the challenge that is on Home. To export another one, open it under Challenges. PISO365 cannot read the file back in.</p>
+<p>In the web app, open Settings and tap Save a backup. You get one file with everything in it. On an iPhone, choose Save to Files. On Android, the file goes to your downloads. Do this now and then, for example once a month, and keep a copy outside your phone, such as in your email, in case you lose it. The file is not locked, so keep it private.</p>
+<p>To get everything back, tap Load a backup. It is in Settings, and on the first page of PISO365 on a new phone. It replaces everything that is on that phone.</p>
+<p>Export as CSV makes a file for a spreadsheet app, with the challenge that is on Home. To export another one, open it under Challenges. PISO365 cannot read that file back in.</p>
 </section>
 <section>
-<h2>I am getting a new iPhone</h2>
-<p>A backup of your iPhone includes your records. Restore that backup on the new iPhone, or move everything across from the old one during setup, and your records come along.</p>
+<h2>I am getting a new phone</h2>
+<p>In the web app, save a backup on the old phone and send yourself the file. On the new phone, put PISO365 on the Home Screen, open it there and tap Load a backup.</p>
+<p>In the app from the App Store, a backup of your iPhone includes your records. Restore that backup on the new iPhone, or move everything across from the old one during setup, and your records come along.</p>
 </section>
 <section>
 <h2>My reminder does not come</h2>
-<p>In the app, open Settings, then Reminders, and check that the daily reminder is on. Then check that notifications are allowed for PISO365 in your phone’s own settings.</p>
-<p>You get no reminder on a day you have already saved. Reminders are planned for the next 30 days, so open the app at least once a month.</p>
+<p>The web app cannot send reminders, but your phone’s calendar can. Tap the bell on Home, choose a time, and add the daily event. If it stays quiet, check in your phone’s own settings that notifications are allowed for your calendar. To stop it, delete the event in your calendar.</p>
+<p>In the app from the App Store, open Settings, then Reminders, and check that the daily reminder is on. Then check that notifications are allowed for PISO365 in your phone’s own settings.</p>
+<p>That app sends no reminder on a day you have already saved. It plans 30 days ahead, so open it at least once a month.</p>
 </section>
 <section>
 <h2>How do I delete everything?</h2>
-<p>In Settings, tap Delete everything. It cannot be undone, so export a copy first if you want one.</p>
+<p>In Settings, tap Delete everything. It cannot be undone, so save a copy first if you want one.</p>
 </section>
 <section>
 <p><a href="privacy.html">Privacy policy</a></p>
